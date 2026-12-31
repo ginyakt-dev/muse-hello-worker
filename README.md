@@ -1,0 +1,19 @@
+# muse-hello-worker
+
+A minimal Cloudflare Worker, deployed as a first trial.
+
+Live: https://muse-hello-worker.ginyakt.workers.dev/
+
+## Endpoints
+
+- `/` — returns `Hello from Cloudflare Workers!`
+- `/health` — returns JSON like `{"ok":true,"service":"muse-hello-worker","time":"..."}`
+
+## Develop / deploy
+
+```bash
+npx wrangler dev
+npx wrangler deploy
+```
+
+Configuration is in `wrangler.jsonc`; the Worker entry point is `src/index.js`.
