@@ -12,8 +12,9 @@ Live: https://muse-hello-worker.ginyakt.workers.dev/
 ## Develop / deploy
 
 ```bash
-npx wrangler dev
-npx wrangler deploy
+npm install
+npm run dev
+npm run deploy
 ```
 
 Configuration is in `wrangler.jsonc`; the Worker entry point is `src/index.js`.
