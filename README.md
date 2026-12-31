@@ -18,3 +18,7 @@ npm run deploy
 ```
 
 Configuration is in `wrangler.jsonc`; the Worker entry point is `src/index.js`.
+
+## Automatic deployment
+
+Pushes to `main` are automatically built and deployed to Cloudflare Workers via Workers Builds.
